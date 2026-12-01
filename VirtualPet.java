@@ -9,8 +9,8 @@ public class VirtualPet {
 	}
 	public VirtualPet(String name, int hunger, int happiness) {
 		this.name = name;
-		this.hunger = 9;
-		this.happiness = 9;
+		this.hunger = hunger;
+		this.happiness = happiness;
 	}
 
 	public String getName() {
